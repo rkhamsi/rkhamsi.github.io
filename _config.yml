@@ -1,0 +1,28 @@
+
+title: Official Summons - Bridget's First Birthday
+description: A Yuletide Birthday Celebration at Khamsi Castle
+
+# Invitation content stored as HTML
+yuletide_summons: |
+  <div class="summons-container">
+    <h1>An Urgent Summons from the Ministry of Magic</h1>
+    <p><em>Delivered by owl. For the eyes of the addressee only.</em></p>
+    <hr>
+    <p><strong>Ministry of Magic</strong><br>
+    Department of Yuletide Celebrations &amp; Festive Affairs</p>
+    <h2>Official Summons to a Birthday Feast</h2>
+    <p>Dear ESTEPH/HERNANDEZ Family,</p>
+    <p>The Ministry is delighted to inform you that you have been selected to attend a most extraordinary Christmas birthday celebration in honour of Bridget Khamsi, who turns one this season.</p>
+    <p>Attendance is mandatory. Cake, butterbeer and an unreasonable quantity of enchanted sweets will be provided.</p>
+    <ul>
+      <li><strong>When:</strong> December 26 at 2:00 PM</li>
+      <li><strong>Where:</strong> Khamsi Castle</li>
+      <li><strong>Dress code:</strong> Robes, pointed hats and festive jumpers. Wands are welcome; unsupervised hexes are not.</li>
+      <li><strong>Please reply by:</strong> December 25, by owl or by word to Professor Brenda</li>
+    </ul>
+    <p>Kindly bring one wrapped gift and your very best holiday cheer. Failure to attend may result in a stern talking-to from the Department.</p>
+    <p>With warmest regards,<br>
+    <strong>Head of the Department of Yuletide Celebrations</strong></p>
+    <hr>
+    <p><small>P.S. Please inform the Ministry of any dietary requirements, including allergies to pixies, Pumpkin Pasties or Christmas pudding.</small></p>
+  </div>
